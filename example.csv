@@ -1,0 +1,6 @@
+change_id,due_date,days_left,status,evidence_gap,uncovered,next_step
+C03,2026-12-07,-3,overdue_unverified,recipient missing or different,8000.00,Escalate to contract manager / reconcile approval balance
+C04,2026-12-10,0,open_unverified,missing delivery reference,3000.00,Confirm delivery before cutoff / reconcile approval balance
+C05,2026-12-16,6,open_unverified,missing delivery date / recipient missing or different / missing delivery reference,2000.00,Confirm delivery before cutoff / reconcile approval balance
+C02,2026-12-04,-6,late,,7000.00,Review delay with contract manager / reconcile approval balance
+C01,2026-12-06,-4,timely,,0.00,Retain delivery evidence
